@@ -352,3 +352,4 @@ $('exp').onclick=async()=>{try{const b=build(true),sc=Math.min(6,8192/b.vw,8192/
  const blob=await new Promise(r=>c.toBlob(r,'image/png'));await saveBlob(blob,'scorebug.png');msg(`Exported ${c.width}×${c.height}px transparent PNG`)}catch(e){msg(e&&e.code==='declined'?'Save cancelled.':'Export failed: '+(e&&e.message||e))}};
 sync();Promise.all(FONTS.map(f=>document.fonts.load(`${f.w} 24px ${f.f}`,'Aa0'))).catch(()=>{}).then(()=>gen(true));
 </script></body></html>
+<!-- Build APK trigger -->
